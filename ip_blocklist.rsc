@@ -4803,7 +4803,6 @@ add list=BLOCKLIST address=117.176.220.76
 add list=BLOCKLIST address=117.179.72.64
 add list=BLOCKLIST address=117.185.174.188
 add list=BLOCKLIST address=117.186.242.106
-add list=BLOCKLIST address=117.187.180.162
 add list=BLOCKLIST address=117.189.26.35
 add list=BLOCKLIST address=117.191.127.86
 add list=BLOCKLIST address=117.191.53.150
@@ -6325,6 +6324,7 @@ add list=BLOCKLIST address=136.114.228.11
 add list=BLOCKLIST address=136.114.54.218
 add list=BLOCKLIST address=136.115.127.165
 add list=BLOCKLIST address=136.115.132.20
+add list=BLOCKLIST address=136.115.167.58
 add list=BLOCKLIST address=136.115.51.168
 add list=BLOCKLIST address=136.116.185.67
 add list=BLOCKLIST address=136.116.249.188
@@ -16577,7 +16577,6 @@ add list=BLOCKLIST address=195.172.212.0/22
 add list=BLOCKLIST address=195.172.216.0/21
 add list=BLOCKLIST address=195.172.96.0/21
 add list=BLOCKLIST address=195.177.92.0/24
-add list=BLOCKLIST address=195.177.93.70
 add list=BLOCKLIST address=195.177.95.0/24
 add list=BLOCKLIST address=195.178.110.101
 add list=BLOCKLIST address=195.178.110.103
@@ -17612,7 +17611,6 @@ add list=BLOCKLIST address=202.1.27.182
 add list=BLOCKLIST address=202.131.126.140
 add list=BLOCKLIST address=202.133.55.232
 add list=BLOCKLIST address=202.136.85.51
-add list=BLOCKLIST address=202.137.113.189
 add list=BLOCKLIST address=202.140.37.103
 add list=BLOCKLIST address=202.141.230.214
 add list=BLOCKLIST address=202.141.36.34
@@ -21532,7 +21530,6 @@ add list=BLOCKLIST address=38.9.97.102
 add list=BLOCKLIST address=39.100.67.218
 add list=BLOCKLIST address=39.100.73.40
 add list=BLOCKLIST address=39.100.74.204
-add list=BLOCKLIST address=39.100.75.221
 add list=BLOCKLIST address=39.100.76.91
 add list=BLOCKLIST address=39.100.77.5
 add list=BLOCKLIST address=39.100.77.59
@@ -26768,6 +26765,7 @@ add list=BLOCKLIST address=79.124.40.114
 add list=BLOCKLIST address=79.124.40.162
 add list=BLOCKLIST address=79.124.49.62
 add list=BLOCKLIST address=79.124.56.254
+add list=BLOCKLIST address=79.124.58.134
 add list=BLOCKLIST address=79.124.58.198/32
 add list=BLOCKLIST address=79.124.58.74
 add list=BLOCKLIST address=79.124.59.82
