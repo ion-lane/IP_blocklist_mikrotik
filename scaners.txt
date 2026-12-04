@@ -10,7 +10,10 @@
 62.84.112.0/20 # yandex cloud
 212.41.10.0/23 # selectel
 212.67.8.0/21 # beget
+212.67.10.0/24 # beget
+212.67.11.0/24 #beget
 85.198.96.0/21 # beget
+85.198.101.0/24 # beget
 5.35.0.0/19 # selectel
 
 # f6.security
