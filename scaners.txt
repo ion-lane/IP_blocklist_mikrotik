@@ -158,3 +158,6 @@
 
 # Company 657aeb44Ri0HX6X8
 151.243.11.0/24
+
+# Searchlight Cyber LLC
+192.207.105.0/24
