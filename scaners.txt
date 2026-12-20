@@ -162,3 +162,6 @@
 
 # Searchlight Cyber LLC
 192.207.105.0/24
+
+#Cybertrends Inc.
+216.126.64.0/19
