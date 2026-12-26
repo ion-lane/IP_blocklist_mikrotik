@@ -165,3 +165,6 @@
 
 #Cybertrends Inc.
 216.126.64.0/19
+
+# Cyber-Security-SG
+43.228.157.0/24
